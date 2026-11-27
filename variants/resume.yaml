@@ -63,12 +63,12 @@ products:
     - name: Hamro Bidhyalaya
       kind: Multi-tenant SaaS
       url: https://school.sahayatri.app
-      text: One deployment serving many schools as separate tenants, each one’s records sealed off in PostgreSQL with row-level security. Admissions through to results, with fee billing, online payment and parent portals. Images are built in GitHub Actions and deployed to a self-managed server.
+      text: One deployment serving many schools as separate tenants, each one’s records sealed off in PostgreSQL with row-level security. Admissions through to results, with fee billing, online payment and parent portals.
       stack: Next.js, Go, PostgreSQL RLS, Prisma, Docker, GitHub Actions
     - name: The Khoji
       kind: Local discovery & SEO
       url: https://the-khoji.com
-      text: Nepal-wide business directory with 34,000+ listings in English and Nepali. Led the SEO, rebuilding the sitemap and indexing around content quality, with LocalBusiness structured data and titles built from each page's own data. Google clicks up 97% and impressions up 88% in 28 days, to 131K.
+      text: Nepal-wide business directory, 34,000+ listings in English and Nepali. Led the SEO, indexing by content quality with structured data and data-driven titles. Google clicks up 97% and impressions up 88% in 28 days, to 131K.
       stack: Next.js, Supabase, PostGIS, Docker, Coolify
     - name: Sahayatri
       kind: Fleet & car rental
@@ -95,6 +95,16 @@ products:
       url: https://dheba-paisa.com/en/welcome
       text: Offline-first ledger in English and Nepali, on Bikram Sambat or Gregorian calendars. Budgets, loans between friends, split trips, push reminders and an AI assistant that answers questions from your own ledger.
       stack: Next.js, TypeScript, Supabase, Claude/Gemini APIs, Cloudflare R2, Docker, Coolify
+    - name: Himalayan Trekkers Choice
+      kind: Trek booking
+      url: https://himalayantrekkerschoice.com
+      text: Booking site for a Kathmandu trekking outfitter, with routes, elevation profiles and fixed or private departures.
+      stack: Next.js, tRPC
+    - name: Kavre Scrap Yard
+      kind: Scrap collection
+      url: https://kavrescrapyard.com
+      text: Bilingual site with live rates, payout estimates and pickup booking, run from the yard’s own dashboard.
+      stack: Go
 
 skills:
   - label: Languages

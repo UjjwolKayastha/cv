@@ -17,9 +17,9 @@ experience:
     - Lead and mentor a team of software engineers, owning technical direction, architecture, code quality and delivery across client and internal products.
     - Design backend systems, APIs and data models for web and real-time applications, turning complex business requirements into scalable solutions.
     - Own schema design and query optimisation in PostgreSQL and MySQL for reporting, analytics and operational workflows.
-    - Introduced code reviews, sprint planning, retrospectives and task estimation, improving code quality and delivery predictability.
+    - Introduced code reviews, sprint planning, retrospectives and estimation, improving code quality and predictability.
     - Build backend services and internal tooling in Go and Python, focused on data processing, automation and reliability.
-    - Serve on the core management team, shaping plans and policies, assessing team members and supporting company operations.
+    - Serve on the core management team, shaping plans and policies and assessing team members.
   # A list replaces the base one outright, so every group is repeated here;
   # only TsuhanSozai differs from cv.yaml.
   project_groups:
@@ -28,11 +28,10 @@ experience:
         - name: TsuhanSozai
           url: https://tsuhan-sozai.com/
           text: >-
-            Drop-shipping wholesale platform for multiple online stores, built on the client’s core
-            sales, purchasing and inventory system. Led backend architecture and data design for
-            multi-warehouse stock with FIFO allocation, purchase orders and transfers; fulfilment that
-            picks the cheapest warehouse and carrier per SKU to quote delivery dates; supplier switching;
-            invoicing, receivables and refunds; and event-driven marketplace sync.
+            Drop-shipping wholesale platform on the client’s core sales, purchasing and inventory system.
+            Led backend architecture and data design for multi-warehouse stock with FIFO allocation,
+            purchase orders and transfers; cheapest warehouse and carrier selection per SKU to quote
+            delivery dates; invoicing, receivables and refunds; and event-driven marketplace sync.
           stack: Next.js, Go, Python, MySQL, Postgres, AWS (Lambda, S3, EC2, SQS)
         - name: Teamplace
           url: https://www.team-place.com
@@ -91,11 +90,6 @@ products:
       url: https://dheba-paisa.com/en/welcome
       text: Offline-first ledger in English and Nepali, on Bikram Sambat or Gregorian calendars. Budgets, loans between friends and split trips.
       stack: Next.js, Supabase
-    - name: Kavre Scrap Yard
-      kind: Scrap collection
-      url: https://kavrescrapyard.com
-      text: Bilingual site with live rates, payout estimates and pickup booking, run from the yard’s own dashboard.
-      stack: Go
 
 skills:
   - label: Languages

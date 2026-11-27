@@ -1,0 +1,110 @@
+# Resume: a full-stack focused version of the CV. Laid over cv.yaml: only the
+# keys below change.
+# Built to dist/resume/, served at /cv/resume/ with noindex.
+# Same rule as cv.yaml: this repo is public, and every claim must be true.
+
+role: Full-Stack Software Engineer & Team Manager
+
+summary: >-
+  Software Engineer and Team Manager with {years}+ years of experience designing and delivering
+  full-stack systems across web, mobile and backend, from database design through to production
+  infrastructure. Currently leading engineering teams at wesionaryTEAM, building multi-tenant SaaS
+  and business products on Next.js, TypeScript, Go and PostgreSQL, and lecturing in web technology
+  and databases at NIST College.
+
+experience:
+  highlights:
+    - Lead and mentor a team of software engineers, owning technical direction, architecture, code quality and delivery across client and internal products.
+    - Design backend systems, APIs and data models for web and real-time applications, turning complex business requirements into scalable solutions.
+    - Own schema design and query optimisation in PostgreSQL and MySQL for reporting, analytics and operational workflows.
+    - Introduced code reviews, sprint planning, retrospectives and task estimation, improving code quality and delivery predictability.
+    - Build backend services and internal tooling in Go and Python, focused on data processing, automation and reliability.
+    - Serve on the core management team, shaping plans and policies, assessing team members and supporting company operations.
+  # A list replaces the base one outright, so every group is repeated here;
+  # only TsuhanSozai differs from cv.yaml.
+  project_groups:
+    - label: As Team Lead
+      projects:
+        - name: TsuhanSozai
+          url: https://tsuhan-sozai.com/
+          text: >-
+            Drop-shipping wholesale platform for multiple online stores, built on the client’s core
+            sales, purchasing and inventory system. Led backend architecture and data design for
+            multi-warehouse stock with FIFO allocation, purchase orders and transfers; fulfilment that
+            picks the cheapest warehouse and carrier per SKU to quote delivery dates; supplier switching;
+            invoicing, receivables and refunds; and event-driven marketplace sync.
+          stack: Next.js, Go, Python, MySQL, Postgres, AWS (Lambda, S3, EC2, SQS)
+        - name: Teamplace
+          url: https://www.team-place.com
+          text: Platform for finding and accessing co-working spaces, people, events and passes across Japan.
+          stack: Next.js, Go, MySQL, GCP
+        - name: Question Market
+          url: https://question.market
+          text: Question-and-answer platform for influencers and fans. Designed backend services, APIs and data models for high-traffic interactions.
+          stack: Next.js, Hasura, Supabase, Prisma, Postgres
+        - name: KOL
+          url: https://iproducer.i-collection.net
+          text: Web application connecting social media influencers with product owners.
+          stack: React, Node.js, GraphQL, Postgres
+    - label: As Full-Stack Developer
+      projects:
+        - name: Spomachi
+          text: Connects clubs with sponsors. Designed the database and built the chat system on Firestore and SQL.
+          stack: Next.js, Go
+        - name: Dental CRM
+          text: Mobile app connecting dental doctors with patients.
+          stack: React Native, Go
+        - name: ArtJoint
+          text: Art gallery web application. Built APIs and the frontend integration.
+          stack: React, Redux, Go
+
+products:
+  intro: Own products and independent client work, designed, built, deployed and operated end to end.
+  items:
+    - name: Hamro Bidhyalaya
+      kind: Multi-tenant SaaS
+      url: https://school.sahayatri.app
+      text: One deployment serving many schools as separate tenants, each one’s records sealed off in PostgreSQL with row-level security. Admissions through to results, with fee billing, online payment and parent portals. Images are built in GitHub Actions and deployed to a self-managed server.
+      stack: Next.js, Go, PostgreSQL RLS, Prisma, Docker, GitHub Actions
+    - name: Sahayatri
+      kind: Fleet & car rental
+      url: https://www.sahayatri.app/
+      text: Chauffeur-driven car rental, with a fleet dashboard for rental businesses and a mobile-first PWA for drivers.
+      stack: Next.js, Supabase, PWA
+    - name: Astral World
+      kind: Inventory & billing
+      url: https://astralworld.store
+      text: Phone-first stock and billing for a retail shop, with size and colour variants, profit tracking and billing that keeps working offline.
+      stack: Go, React, Coolify, Oracle VPS
+    - name: Nilami
+      kind: Auction portal
+      url: https://nilami.sahayatri.app
+      text: Public portal for bank collateral auctions, with a recovery-department dashboard covering the auction lifecycle, bidder records and deposit verification.
+      stack: Go, React, Postgres, Coolify, Oracle VPS, Cloudflare R2
+    - name: Nepalogy
+      kind: Commerce & inventory
+      url: https://nepalogyintl.com.np
+      text: E-commerce and inventory platform with quotes over WhatsApp, guest checkout and an admin dashboard.
+      stack: Next.js, Supabase, Drizzle
+    - name: Dheba
+      kind: Personal finance
+      url: https://dheba-paisa.com/en/welcome
+      text: Offline-first ledger in English and Nepali, on Bikram Sambat or Gregorian calendars. Budgets, loans between friends and split trips.
+      stack: Next.js, Supabase
+    - name: Kavre Scrap Yard
+      kind: Scrap collection
+      url: https://kavrescrapyard.com
+      text: Bilingual site with live rates, payout estimates and pickup booking, run from the yard’s own dashboard.
+      stack: Go
+
+skills:
+  - label: Languages
+    items: TypeScript, JavaScript, Go, Python, SQL, Java
+  - label: Full-stack
+    items: Next.js, React, Node.js, NestJS, REST APIs, tRPC, GraphQL, Hasura, React Native, Tailwind CSS
+  - label: Data
+    items: PostgreSQL (schema design, RLS, PostGIS), Prisma, Drizzle, MySQL, MongoDB, MSSQL, Supabase, Firebase
+  - label: Cloud & DevOps
+    items: Git workflows, GitHub Actions CI/CD, Docker, AWS (Lambda, S3, EC2, SQS, Cognito), GCP, Oracle Cloud, Coolify, Cloudflare R2
+  - label: Practices
+    items: Multi-tenant SaaS architecture, system and database design, code review, Agile, technical leadership, mentoring, AI-assisted development (Claude Code)

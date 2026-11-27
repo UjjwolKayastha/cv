@@ -29,7 +29,7 @@ experience:
           url: https://tsuhan-sozai.com/
           text: >-
             Drop-shipping wholesale platform on the client’s core sales, purchasing and inventory system.
-            Led backend architecture and data design for multi-warehouse stock with FIFO allocation,
+            Led full-stack architecture and data design for multi-warehouse stock with FIFO allocation,
             purchase orders and transfers; cheapest warehouse and carrier selection per SKU to quote
             delivery dates; invoicing, receivables and refunds; and event-driven marketplace sync.
           stack: Next.js, Go, Python, MySQL, Postgres, AWS (Lambda, S3, EC2, SQS)
